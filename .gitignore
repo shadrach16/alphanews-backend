@@ -1,0 +1,67 @@
+# ----------------------------------------------------------------------
+# Generated Files and Folders
+# ----------------------------------------------------------------------
+# Dependency directory
+/node_modules
+# Testing and coverage
+/coverage
+
+# Logs and databases
+# Keep debug/log files out of source control
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Mac/Linux system files
+.DS_Store
+
+# IDE and Editor Directories and Files
+# Visual Studio Code
+.vscode/
+# Intellij/Webstorm
+.idea/
+
+# ----------------------------------------------------------------------
+# Environment and Configuration Files (CRITICAL SECURITY)
+# ----------------------------------------------------------------------
+# Environment variables file containing credentials, API keys, etc.
+# Your database URI (like the MongoDB string) will be in here!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Local secrets file that might override .env
+/config/local-secrets.json
+/config/config.json
+
+# ----------------------------------------------------------------------
+# Build/Distribution Artifacts
+# ----------------------------------------------------------------------
+# Compiled JavaScript (if you use TypeScript or Babel)
+/dist
+/build
+
+# Bundlers/Transpilers
+/out
+/es
+/lib
+
+# npm package cache and artifact files
+.npm
+.nvm
+.cache
+.pnpm-store
+
+# ----------------------------------------------------------------------
+# Operating System files
+# ----------------------------------------------------------------------
+# Thumbnails
+.Spotlight-V100
+.Trashes
+
+# Other files
+/tmp
