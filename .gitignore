@@ -37,6 +37,7 @@ lerna-debug.log*
 # Local secrets file that might override .env
 /config/local-secrets.json
 /config/config.json
+pnpm-lock.yaml
 
 # ----------------------------------------------------------------------
 # Build/Distribution Artifacts
