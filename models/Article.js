@@ -7,7 +7,7 @@ const ArticleSchema = new mongoose.Schema({
   author: { type: String, required: true },
   publishDate: { type: Date, default: Date.now },
   category: { type: String, required: true, index: true },
-  team: { type: String, required: true, index: true },
+  team: { type: String,   index: true },
   imageUrl: { type: String, required: true },
   featured: { type: Boolean, default: false, index: true },
   trending: { type: Boolean, default: false, index: true },
